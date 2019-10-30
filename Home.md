@@ -24,5 +24,5 @@ We always need people who...
 
 - Join us on Slack: 
   1. Sign Up on [slack.rancher.io](https://slack.rancher.io/)
-  2. Go to [rancher-users.slack.com](https://rancher-users.slack.com) -> 
+  2. Go to [rancher-users.slack.com](https://rancher-users.slack.com)
   3. join the dedicated #k3d channel (search channel or type `/join #k3d` in the message field)
